@@ -1,0 +1,41 @@
+# The owner's details
+
+Copy this file to context/owner.md and fill in what is known. One `key: value` on each line; separate list items with a semicolon. A blank line is skipped, and the jobs say what is missing. A value that starts with CONFIRM is never used in a message.
+
+- name: Black Thoughts
+- host:
+- host_bio:
+- promise:
+- who:
+- members_get:
+- city:
+- address:
+- hours:
+- website:
+- shop_link:
+- catalog:
+- price:
+- show_price: no
+- shipping:
+- payment:
+- bitcoin: CONFIRM whether bitcoin is accepted, and through what checkout
+- certificates: CONFIRM how certificates of authenticity are made, and for which works
+- provenance_records:
+- returns:
+- wholesale_terms:
+- wholesale_contact:
+- artist_terms:
+- artist_onboarding:
+- artist_submissions:
+- artists_consented:
+- events:
+- goal:
+- booker:
+- booking_link:
+- sender_email:
+- linkedin:
+- instagram:
+- topics:
+- communities:
+- never_invite:
+- signature:
