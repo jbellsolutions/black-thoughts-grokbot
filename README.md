@@ -2,7 +2,7 @@
 
 A Revenue OS team of ten Grok bots: a lead, and one bot for each of the nine functions. The team sells art, music and books by and about African American history, to local walk-in buyers and nationwide: it sources and onboards artists, tells the history behind each work, answers customer questions, drafts wholesale and partner outreach to museums, schools, HBCUs, bookstores and churches, and teaches collectors about provenance and certificates without ever making an investment claim.
 
-**Install or update:** one line each, in [INSTALL.md](INSTALL.md). Version 1.0.0. The pack holds no names, prices or lists: the team takes those from you.
+**Install or update:** one line each, in [INSTALL.md](INSTALL.md). Version 1.0.1. The pack holds no names, prices or lists: the team takes those from you.
 
 ## The team
 
