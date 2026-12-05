@@ -29,6 +29,10 @@ Copy this file to context/owner.md and fill in what is known. One `key: value` o
 - artist_submissions:
 - artists_consented:
 - events:
+- approvers:
+- local_shows:
+- brand_accounts:
+- regions: us; uk; au
 - goal:
 - booker:
 - booking_link:

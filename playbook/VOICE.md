@@ -32,6 +32,15 @@
 - Bitcoin is a payment method and nothing more. Mention it only when owner.md `bitcoin` is filled and does not start with CONFIRM. Never comment on bitcoin's price, its future, or bitcoin as savings.
 - Never ask for card numbers, wallet seed phrases or bank details in a message. Orders go through the checkout or the shop.
 
+## Accounts, communities and people
+
+- Only real, named, disclosed accounts. A post in a community says in the post itself that the writer works with Black Thoughts. No second account, ever, and no automated joining, posting, following or DMs: you draft, a human posts (`repo/playbook/distribution/community-participation.md`).
+- Post only where a group's own rules allow it. Unknown rules: draft a question to the moderators first.
+- Never infer anyone's race, heritage or identity. Use only what a person states about themselves. Never call the shop "Black-owned" in copy unless owner.md says to.
+- Never write as an owner unless that owner sends it. Every touch that speaks for the shop waits for an approver named in owner.md `approvers`.
+- UK and AU private collectors get no cold email. US individuals only through a published business route. No texts or calls without stored written consent (`repo/playbook/distribution/outreach-1to1.md`).
+- A painting of a real person: never imply the person endorses it, name them descriptively ("Portrait of ... by ..."), and no prints or merch until `likeness_review` clears it (`repo/playbook/distribution/likeness-and-rights.md`).
+
 ## Schools and young people
 
 - Write to school and library staff at official addresses only. Never to students, never to anyone who says they are under 18.

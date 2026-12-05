@@ -1,0 +1,15 @@
+{
+  "_note": "Example shape only, not a real listing. One file per artwork; tags use facet:value pairs from repo/distribution/tags.csv with a weight.",
+  "title": "Untitled (portrait of a jazz singer)",
+  "kind": "original",
+  "medium": "acrylic on canvas",
+  "price_usd": null,
+  "target_regions": ["us", "uk", "au"],
+  "subject_people": [],
+  "tags": {
+    "culture": {"african-american": 1.0},
+    "theme": {"music": 1.5},
+    "genre": {"portrait": 1.0}
+  },
+  "community_search_terms": {}
+}

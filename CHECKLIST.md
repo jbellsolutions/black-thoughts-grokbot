@@ -19,6 +19,10 @@ Everything only the owner can do, in one list. The team works on drafts without 
 | 13 | [ ] Bitcoin | Say whether bitcoin is accepted and through what checkout (owner.md `bitcoin`). Until then the team never offers it | Bitcoin named as a way to pay |
 | 14 | [ ] Wholesale terms | Your wholesale price list, minimums and who handles orders (owner.md `wholesale_terms`, `wholesale_contact`) | Wholesale answers to museums, schools, bookstores and churches |
 | 15 | [ ] Orders and the shop's inbox | Sign in the shop's email and say where orders and customer questions arrive (website, marketplace, social inbox) | Customer questions answered the same day |
+| 16 | [ ] Approvers and brand accounts | Name who approves each touch (owner.md `approvers`) and the one real, disclosed account per platform that posts (`brand_accounts`). A human joins groups and posts | Community posts, offers and applications |
+| 17 | [ ] The distribution seed | Put your private seed files (communities, collectors, artists) in `data/distribution/seed/`, then say "build the distribution database" | Matching each painting to its communities and collectors |
+| 18 | [ ] A lawyer's once-over | The consignment agreement, the likeness rules for paintings of real people, and the UK and AU outreach footer | Prints of real people; UK and AU offers |
+| 19 | [ ] Read-only Reddit access | A Reddit developer app for read-only API access, given at the hidden prompt; Facebook groups need a person signed in | The Community Mapper and Buyer Radar on Reddit and Facebook |
 
 ## The switches that make it run without you
 

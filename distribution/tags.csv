@@ -1,0 +1,27 @@
+facet,value,label,synonyms
+culture,african-american,African American,african american|african-american|black american|black art|black artist|black artists|black creatives|black history|black culture|afro-american
+culture,african-diaspora,African diaspora,diaspora|african diaspora|afro|pan-african|black british|caribbean|haitian|african art|contemporary african|africa
+culture,black-women,Black women artists,black women|women artists|female artists|womxn
+theme,music,Music,music|musician|singer|jazz|soul|r&b|rnb|hip-hop|hip hop|record|vinyl|blues|gospel
+theme,jazz,Jazz,jazz
+theme,soul-rnb,Soul and R&B,soul|r&b|rnb|neo-soul|quiet storm
+theme,civil-rights,Civil rights,civil rights|mlk|martin luther king|freedom|movement|juneteenth|emancipation
+theme,history,History,history|historical|heritage|archive|museum of african american
+theme,faith,Faith,church|faith|gospel|spiritual
+theme,hbcu,HBCU,hbcu|famu|howard|spelman|morehouse|hampton
+theme,literature,Books and literature,book|books|literature|author|poetry|poet|reading
+genre,portrait,Portraiture,portrait|portraiture|figurative|figure|likeness
+genre,abstract,Abstract,abstract|abstraction
+genre,contemporary,Contemporary,contemporary|emerging
+genre,print,Prints and works on paper,print|prints|printmaking|works on paper|giclee|lithograph
+genre,folk-self-taught,Folk and self-taught,folk|self-taught|outsider|vernacular
+audience,collectors,Collectors,collector|collectors|collecting|patron|patrons|acquisition|acquisitions|acquire
+audience,fans,Fan community,fan|fans|fandom|fan club|appreciation
+audience,artists,Artists' community,artist community|artists'|for artists|artist lounge
+place,florida,Florida,florida|miami|orlando|jacksonville|tallahassee
+region,us,United States,us|usa|united states|u.s.
+region,uk,United Kingdom,uk|united kingdom|london|england|scotland|wales|manchester|birmingham|bristol
+region,au,Australia,australia|sydney|melbourne|adelaide|brisbane|perth|canberra|nsw|vic|qld
+institution_type,museum,Museum,museum|gallery of|art gallery of|national gallery
+institution_type,auction,Auction,auction|auctions
+institution_type,fair,Art fair,art fair|fair
