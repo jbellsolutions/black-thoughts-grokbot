@@ -16,7 +16,7 @@ DB = DATA / "distribution.db"
 
 def load_tags(con):
     tags = []
-    for r in csv.DictReader(open(ROOT / "tags.csv", encoding="utf-8")):
+    for r in csv.DictReader(open(DATA / "tags.csv" if (DATA / "tags.csv").exists() else ROOT / "tags.csv", encoding="utf-8")):
         cur = con.execute("INSERT OR IGNORE INTO tag(facet,value,label) VALUES(?,?,?)", (r["facet"], r["value"], r["label"]))
         tid = con.execute("SELECT id FROM tag WHERE facet=? AND value=?", (r["facet"], r["value"])).fetchone()[0]
         for p in [s.strip().lower() for s in r["synonyms"].split("|") if s.strip()]:

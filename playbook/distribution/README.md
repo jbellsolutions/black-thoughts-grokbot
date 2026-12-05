@@ -6,7 +6,7 @@ The nine agents share this machine. Each one's part is in [FUNCTIONS.md](../FUNC
 
 ## Shared contract (every agent)
 
-- **One distribution database** in the shape of `repo/distribution/schema.sql`, at `data/distribution/distribution.db`. Build it with `python3 repo/distribution/build_db.py` from `repo/distribution/tags.csv` and the owner's private seed CSVs in `data/distribution/seed/`. The seed files (communities, collectors, artists) are private: they come from the owner at install and never go into a pack or a public page.
+- **One distribution database** in the shape of `repo/distribution/schema.sql`, at `data/distribution/distribution.db`. Build it with `python3 repo/distribution/build_db.py` from `repo/distribution/tags.csv` and the owner's private seed CSVs in `data/distribution/seed/`. `tags.csv` ships with no home-region place tags: add a `place` row for the shop's own city and region (owner.md `city`) to the copy in `data/distribution/` before the first build. The seed files (communities, collectors, artists) are private: they come from the owner at install and never go into a pack or a public page.
 - **Evidence or it didn't happen.** Every row that drives an action has an evidence URL and the date it was checked.
 - **Drafts only.** Every external action goes draft → approval → send. The owners named in owner.md `approvers` approve anything that speaks for the shop: posts, offers, applications, prices, joining a group. An approval records the approver's own words.
 - **Suppression** runs at draft time and again at send time. An opt-out or a decline is final.

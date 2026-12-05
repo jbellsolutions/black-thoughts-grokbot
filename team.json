@@ -1,6 +1,6 @@
 {
  "_doc": "The Revenue OS team: one lead and one Grok bot for each of the nine functions. Every routine hands one job (jobs/<job>.md) to the CLI named by engine through tools/job.py. tools/team.py, install.py, update.py and check.py read this. Cron is UTC.",
- "version": "1.1.0",
+ "version": "1.1.1",
  "name": "Black Thoughts",
  "workspace": "/workspace/black-thoughts",
  "link": "https://github.com/jbellsolutions/black-thoughts-grokbot/releases/latest/download/black-thoughts.zip",
